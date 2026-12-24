@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe8ef">
+<title>A little apology for Sayo 💗</title>
+<style>
+  :root{--pink:#f7b8cb;--rose:#d85f88;--deep:#87405d;--cream:#fff9fb;--ink:#694456}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;
+    background:radial-gradient(circle at 15% 10%,#fff 0 7%,transparent 30%),linear-gradient(145deg,#fff5f8,#ffe5ed 55%,#fff7fa);overflow-x:hidden}
+  .floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .floaty{position:absolute;bottom:-40px;opacity:.55;animation:floatUp linear infinite}
+  @keyframes floatUp{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+  .wrap{position:relative;z-index:1;width:min(760px,92%);margin:auto;padding:30px 0 60px}
+  .topline{text-align:center;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#b46c87}
+  .card{background:rgba(255,255,255,.82);border:1px solid #fff;box-shadow:0 18px 55px #b85c7b20;border-radius:28px;padding:clamp(22px,5vw,42px);margin:18px 0;text-align:center;backdrop-filter:blur(8px)}
+  .hero{padding-top:42px;padding-bottom:42px}
+  .eyebrow{display:inline-block;background:#fff0f5;color:#b34e75;border-radius:999px;padding:8px 14px;font-size:.85rem}
+  h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.5rem,8vw,4.8rem);line-height:1.02;color:#a9476c;margin:20px 0 12px}
+  h2{font-family:Georgia,serif;font-weight:500;color:#a9476c;font-size:clamp(1.7rem,5vw,2.35rem);margin:0 0 12px}
+  p{line-height:1.75;margin:10px auto;max-width:590px}
+  .sub{font-size:1.05rem;color:#91677a}
+  .heart{font-size:2rem;display:inline-block;animation:beat 1.3s infinite}
+  @keyframes beat{50%{transform:scale(1.18)}}
+  button{border:0;border-radius:999px;padding:13px 21px;font:inherit;font-weight:700;cursor:pointer;transition:transform .2s,box-shadow .2s}
+  button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #c65e8228}
+  .primary{background:linear-gradient(135deg,#e982a4,#d65d86);color:white}
+  .soft{background:#fff0f5;color:#a9476c;border:1px solid #f6d1de}
+  .buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+  .hidden{display:none!important}
+  .note{background:#fff7fa;border:1px dashed #edb2c6;border-radius:20px;padding:20px;margin:18px auto;max-width:570px}
+  .tiny{font-size:.88rem;color:#a07889}
+  .joke{font-family:Georgia,serif;font-size:clamp(1.2rem,4vw,1.65rem);color:#b14f75;line-height:1.5}
+  .stamp{display:inline-block;border:2px solid #e99ab4;color:#c45a7d;padding:7px 13px;border-radius:12px;transform:rotate(-5deg);font-weight:800;letter-spacing:.08em}
+  .promise{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:20px}
+  .promise div{background:#fff6f9;border-radius:17px;padding:16px;font-size:.94rem}
+  .final{background:linear-gradient(145deg,#fff,#fff0f5)}
+  .footer{font-size:.82rem;text-align:center;color:#a77b8d;padding:8px}
+  .confetti{position:fixed;z-index:5;pointer-events:none;font-size:20px;animation:burst 1.7s ease-out forwards}
+  @keyframes burst{0%{transform:translate(0,0) scale(.6);opacity:1}100%{transform:translate(var(--x),var(--y)) rotate(220deg) scale(1.3);opacity:0}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="floaties" id="floaties"></div>
+<main class="wrap">
+  <div class="topline">a tiny page, with a big sorry</div>
+
+  <section class="card hero">
+    <div class="heart">💗</div><br>
+    <span class="eyebrow">A little something for Sayo</span>
+    <h1>Hey, Sayo!</h1>
+    <p class="sub">Before anything else… I owe you a proper apology. 🥺</p>
+    <p>I made this tiny corner of the internet just to tell you what I should've said properly in the first place.</p>
+    <div class="buttons"><button class="primary" onclick="openLetter()">Open your letter 💌</button></div>
+    <p class="tiny">P.S. No pressure to stop being angry instantly. Just hear me out? 😭</p>
+  </section>
+
+  <section class="card hidden" id="letter">
+    <span class="stamp">FROM YOUR SILLY FRIEND</span>
+    <h2>Okay, jokes aside…</h2>
+    <p>I'm genuinely sorry, Sayo. ❤️</p>
+    <p>That <b>“Jassu da janam hua bagga wali raat”</b> message was meant to make you laugh. I was just being silly and trying to tease you — I wasn't trying to replace your Christmas wish with a joke or make you feel like I wasn't taking the moment seriously.</p>
+    <p>But I get that it didn't land the way I intended. And even after I wished you properly, I can see that the joke still upset you. I should've been a little more thoughtful instead of assuming you'd find it funny.</p>
+    <p><b>Your feelings matter to me,</b> even when I'm only trying to be funny. I never wanted to make you feel otherwise.</p>
+    <div class="note"><p class="joke">My intention: 😂<br>Actual result: 😐💢<br>My current situation: 🧍🏻‍♂️</p><p class="tiny">A comedian? Debatable. Sorry? Very much.</p></div>
+    <button class="soft" onclick="reveal('appreciation')">Okay, one more thing… 🌷</button>
+  </section>
+
+  <section class="card hidden" id="appreciation">
+    <h2>One thing I don't joke about</h2>
+    <p>I'm really grateful for you and for the bond we share. The random conversations, the bakbak, the teasing, and all the little everyday moments — they genuinely mean a lot to me.</p>
+    <p>I don't want one silly, badly-timed joke to make you feel any less appreciated. You're special to me, Sayo, and I hope you never have to guess that.</p>
+    <div class="promise">
+      <div>🤍 <b>I'll listen</b><br><span class="tiny">instead of assuming</span></div>
+      <div>🌷 <b>I'll be thoughtful</b><br><span class="tiny">even while teasing</span></div>
+      <div>😂 <b>I'll keep joking</b><br><span class="tiny">but read the room first</span></div>
+    </div>
+    <div class="buttons"><button class="primary" onclick="reveal('final')">Take me to the important question 💗</button></div>
+  </section>
+
+  <section class="card final hidden" id="final">
+    <div class="heart">🥺</div>
+    <h2>Will you forgive me, Sayo?</h2>
+    <p>I know a website can't undo an annoyed moment, and you don't have to forgive me just because I made one. I just wanted to make you smile and let you know that I'm truly sorry.</p>
+    <p><b>Whenever you're ready, okay?</b> ❤️</p>
+    <div class="buttons">
+      <button class="primary" onclick="forgive()">Okay, I forgive you 💗</button>
+      <button class="soft" onclick="stillMad()">I'm still angry 😤</button>
+    </div>
+    <p id="response" class="tiny" aria-live="polite"></p>
+  </section>
+  <div class="footer">Made with care, a little embarrassment, and absolutely no intention of starting another Jassu da Janam debate. 💌</div>
+</main>
+<script>
+  const floaties=document.getElementById('floaties');
+  ['♡','♥️','✿','⋆','♡','♥️'].forEach((s,i)=>{const e=document.createElement('span');e.className='floaty';e.textContent=s;e.style.left=(8+i*16)+'%';e.style.animationDuration=(10+i%3*3)+'s';e.style.animationDelay=(-i*2)+'s';e.style.fontSize=(18+i%3*9)+'px';floaties.appendChild(e)});
+  function reveal(id){document.getElementById(id).classList.remove('hidden');document.getElementById(id).scrollIntoView({behavior:'smooth',block:'center'});}
+  function openLetter(){reveal('letter');}
+  function burst(){const symbols=['💗','💖','💕','✨','🌸'];for(let i=0;i<24;i++){const e=document.createElement('span');e.className='confetti';e.textContent=symbols[i%symbols.length];e.style.left=(45+Math.random()*10)+'vw';e.style.top=(45+Math.random()*10)+'vh';e.style.setProperty('--x',(Math.random()*440-220)+'px');e.style.setProperty('--y',(Math.random()*-420-40)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1800)}}
+  function forgive(){document.getElementById('response').textContent='YAY… okay, I’ll stop being dramatic now. Thank you, Sayo. Sending you the biggest virtual hug. 🫂💗';burst();}
+  function stillMad(){document.getElementById('response').textContent='Fair enough 😭 Take your time. I’ll let you be angry, and my sorry still stands. No pressure. ❤️';}
+</script>
+</body>
+</html>
